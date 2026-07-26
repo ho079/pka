@@ -1,0 +1,1 @@
+<%= image_tag "IMG_8333 (1).jpeg", class: "logo-image" %>
